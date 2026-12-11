@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "23 * * * *"
   workflow_dispatch:
+    inputs:
+      rebuild:
+        description: "Rebuild Pages even when data is unchanged"
+        type: boolean
+        default: false
 permissions:
   contents: write
   pages: write
@@ -34,7 +39,7 @@ jobs:
           echo "changed=true" >> "$GITHUB_OUTPUT"
       # A GITHUB_TOKEN push does not itself trigger a legacy GitHub Pages build.
       - name: Request updated Pages build
-        if: steps.changed.outputs.changed == 'true'
+        if: steps.changed.outputs.changed == 'true' || (github.event_name == 'workflow_dispatch' && inputs.rebuild)
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api --method POST "repos/${{ github.repository }}/pages/builds"

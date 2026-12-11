@@ -18,6 +18,7 @@ HOSTS = {"math.fudan.edu.cn", "scms.fudan.edu.cn"}
 SCMS = "https://scms.fudan.edu.cn/index.htm"
 MATH_SOURCES = (
     ("https://math.fudan.edu.cn/", "学术通知"),
+    ("https://math.fudan.edu.cn/xsbg/list.htm", "学术报告"),
     ("https://math.fudan.edu.cn/xshy/list.htm", "学术会议"),
     ("https://math.fudan.edu.cn/sqxx/list.htm", "暑期学校"),
     ("https://math.fudan.edu.cn/tlb/list.htm", "讨论班"),

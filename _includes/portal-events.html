@@ -1,6 +1,14 @@
 <div class="event-list">
 {% assign event_limit = include.limit | default: 9999 %}
-{% for event in site.data.events.events limit: event_limit %}
+{% assign event_rows = site.data.events.events %}
+{% if include.kind %}{% assign event_rows = event_rows | where: "date_kind", include.kind %}{% endif %}
+{% if include.upcoming %}{% assign event_rows = event_rows | sort: "start" %}{% endif %}
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% assign displayed = 0 %}
+{% for event in event_rows %}
+  {% if include.upcoming and event.end < today %}{% continue %}{% endif %}
+  {% if displayed >= event_limit %}{% break %}{% endif %}
+  {% assign displayed = displayed | plus: 1 %}
   <article class="event-card" data-search="{{ event.title | escape }} {{ event.source | escape }} {{ event.category | escape }} {{ event.speaker | escape }}">
     <div class="event-date" aria-hidden="true"><span>{{ event.month | escape }}</span><strong>{{ event.day | escape }}</strong><small>{{ event.year }}</small></div>
     <div class="event-info">
@@ -11,4 +19,5 @@
     </div>
   </article>
 {% endfor %}
+{% if displayed == 0 %}<p class="source-note">暂未发现此类官方公告。</p>{% endif %}
 </div>
