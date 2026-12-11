@@ -1,0 +1,40 @@
+name: Refresh official academic activities
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: official-academic-activities
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check metadata parser
+        run: python3 -m unittest discover -s scripts -p test_refresh_events.py
+      - name: Collect public official metadata
+        run: python3 scripts/refresh_events.py
+      - name: Save changed records
+        id: changed
+        run: |
+          if git diff --quiet -- _data/events.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add _data/events.json
+          git commit -m "Update official academic activity metadata"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      # A GITHUB_TOKEN push does not itself trigger a legacy GitHub Pages build.
+      - name: Request updated Pages build
+        if: steps.changed.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"

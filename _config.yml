@@ -16,7 +16,7 @@
 title: FDU-MATH
 email: fdumath4github@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Journey to the Fabulous Realm of Truthiness in Mathematics
+  Student-led academic resources for Fudan mathematics and SCMS
   # twitter_username: username
 github_username: FDU-MATH
 minimal_mistakes_skin: contrast
@@ -29,7 +29,7 @@ remote_theme: mmistakes/minimal-mistakes
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
 paginate_path: /page:num/
-timezone: CN
+timezone: Asia/Shanghai
 
 include:
   - _pages

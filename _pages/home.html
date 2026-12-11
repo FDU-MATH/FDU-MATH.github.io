@@ -1,0 +1,38 @@
+---
+layout: portal
+permalink: /
+title: 数学学生学术平台
+description: 数学科学学院与上海数学中心学生自主维护的学习、学术活动和研究工具平台。
+---
+<section class="hero">
+  <div class="hero-shell">
+    <div class="hero-copy">
+      <div class="hero-tag"><span class="status-dot"></span> STUDENT-LED · FUDAN MATH &amp; SCMS</div>
+      <p class="hero-kicker">联结好奇心与数学世界</p>
+      <h1>思考无界。<br><em>探索有序。</em></h1>
+      <p class="hero-desc">为复旦数学科学学院与上海数学中心学生建立的开放学术平台。发现知识、学术活动、研究工具与同行。</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="{{ '/resources/' | relative_url }}">探索资源 <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" href="{{ '/events/' | relative_url }}">近期活动 <span aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="hero-visual" aria-label="恩内珀极小曲面的三维网格示意">
+      <div class="coordinate-grid"></div>
+      <canvas id="surface" aria-hidden="true" width="900" height="700"></canvas>
+      <div class="visual-label"><span>01 / GEOMETRY</span><strong>Enneper surface</strong><small>三维极小曲面 · Drag to explore</small></div>
+      <button class="motion-control" id="motion-toggle" type="button" aria-label="暂停曲面旋转" aria-pressed="false"><span aria-hidden="true">Ⅱ</span> 暂停</button>
+    </div>
+  </div>
+</section>
+<section class="section section-shell">
+  <div class="section-top"><div><span class="eyebrow">EXPLORE THE PLATFORM</span><h2>从这里开始</h2></div><p>四个入口，一个学生社区。</p></div>
+  <div class="feature-grid">
+    <a class="feature-card" href="{{ '/learn/' | relative_url }}"><span class="feature-index">01 / STUDIES</span><span class="feature-symbol">∫</span><h3>学习</h3><p>课程资料、数学阅读与学习路径。</p><span class="feature-link">浏览学习资源 →</span></a>
+    <a class="feature-card" href="{{ '/events/' | relative_url }}"><span class="feature-index">02 / EVENTS</span><span class="feature-symbol">◷</span><h3>学术活动</h3><p>讲座、暑期学校、会议与申请时点。</p><span class="feature-link">查看近期活动 →</span></a>
+    <a class="feature-card" href="{{ '/resources/' | relative_url }}"><span class="feature-index">03 / RESOURCES</span><span class="feature-symbol">λ</span><h3>工具与资源</h3><p>TeX-kit、论文模板与数学研究软件。</p><span class="feature-link">打开工具箱 →</span></a>
+    <a class="feature-card" href="{{ '/community/' | relative_url }}"><span class="feature-index">04 / COMMUNITY</span><span class="feature-symbol">∞</span><h3>社区</h3><p>连接同行、分享经验、参与开源维护。</p><span class="feature-link">了解学生社区 →</span></a>
+  </div>
+</section>
+<section class="section section-alt"><div class="section-shell">
+  <div class="section-top"><div><span class="eyebrow">WHAT'S NEXT</span><h2>近期学术活动</h2></div><a class="text-link" href="{{ '/events/' | relative_url }}">全部活动 →</a></div>
+  {% include portal-events.html limit=6 %}
+  <p class="source-note">来源：数学科学学院与上海数学中心官网。目录定时更新，具体安排请查阅原文。</p>
+</div></section>
+<section class="section section-shell"><div class="resource-callout"><div><span class="eyebrow">RESEARCH TOOLKIT</span><h2>把时间留给数学。</h2><p>论文排版与研究工具，从统一的 TeX-kit 入口开始。</p></div><a class="btn btn-primary" href="{{ '/resources/' | relative_url }}">查看工具与资源 ↗</a></div></section>

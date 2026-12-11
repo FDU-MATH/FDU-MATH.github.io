@@ -1,0 +1,17 @@
+name: Portal validation
+on:
+  push:
+    branches: [main, "redesign/**"]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build with GitHub Pages toolchain
+        uses: actions/jekyll-build-pages@v1
+      - run: node --check assets/portal/portal.js
+      - run: python3 scripts/check_portal.py _site

@@ -1,0 +1,12 @@
+---
+layout: portal
+permalink: /events/
+title: 学术活动
+---
+<section class="page-intro section-shell"><span class="eyebrow">02 / EVENTS</span><h1>学术活动</h1><p>汇集数学科学学院与上海数学中心官网公布的讲座、会议、讨论班与暑期学校。</p></section>
+<section class="section-shell">
+  <div class="search-box"><label for="event-search">检索活动</label><input type="search" id="event-search" placeholder="例如：代数几何、SCMS、formal verification"><p id="event-count" aria-live="polite"></p></div>
+  {% include portal-events.html %}
+  <p class="source-note">仅收录公开官网元数据，公告发布日期与实际活动日期分别标记。<br>数据最新变更日期：{{ site.data.events.updated_on }}。请以对应官网原文为准。</p>
+  <p><a class="text-link" href="{{ '/activities/' | relative_url }}">旧站活动纪实 →</a></p>
+</section>

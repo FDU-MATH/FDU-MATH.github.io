@@ -1,5 +1,5 @@
 ---
-permalink: /about/
+permalink: /archive/2022-about/
 title: "VISITORS"
 ---
 

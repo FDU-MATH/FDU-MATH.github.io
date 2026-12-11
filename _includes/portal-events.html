@@ -1,0 +1,14 @@
+<div class="event-list">
+{% assign event_limit = include.limit | default: 9999 %}
+{% for event in site.data.events.events limit: event_limit %}
+  <article class="event-card" data-search="{{ event.title | escape }} {{ event.source | escape }} {{ event.category | escape }} {{ event.speaker | escape }}">
+    <div class="event-date" aria-hidden="true"><span>{{ event.month | escape }}</span><strong>{{ event.day | escape }}</strong><small>{{ event.year }}</small></div>
+    <div class="event-info">
+      <div class="eyebrow">{{ event.category | escape }} <span aria-hidden="true">·</span> {{ event.source | escape }}</div>
+      <h3><a href="{{ event.url | escape }}">{{ event.title | escape }} <span aria-hidden="true">↗</span></a></h3>
+      {% if event.speaker != "" %}<p>{{ event.speaker | escape }}</p>{% endif %}
+      <div class="event-meta">{% if event.date_kind == "announcement" %}公告发布日期{% else %}活动日期{% endif %}：{{ event.date_text | escape }} · <a href="{{ event.url | escape }}">官网原文 ↗</a></div>
+    </div>
+  </article>
+{% endfor %}
+</div>

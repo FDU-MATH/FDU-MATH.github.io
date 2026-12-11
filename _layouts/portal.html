@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="theme-color" content="#061627">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}FDU-MATH</title>
+  <link rel="stylesheet" href="{{ '/assets/portal/portal.css' | relative_url }}">
+  <script defer src="{{ '/assets/portal/portal.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转至内容</a>
+  <header class="masthead">
+    <div class="nav-shell">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="FDU-MATH 首页">
+        <img src="{{ '/assets/portal/brand.png' | relative_url }}" class="brand-mark" alt="">
+        <span><b>FDU<span class="brand-accent">·</span>MATH</b><small>数学学生学术平台</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">菜单 <span aria-hidden="true">☰</span></button>
+      <nav class="nav-links" id="main-nav" aria-label="主导航">
+        {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+        <a class="nav-github" href="https://github.com/FDU-MATH">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="footer">
+    <div class="footer-shell"><div><strong>FDU-MATH</strong><p>复旦大学数学科学学院与上海数学中心学生自主维护的非官方平台。</p></div><div class="footer-links"><a href="https://math.fudan.edu.cn/">数院官网 ↗</a><a href="https://scms.fudan.edu.cn/">SCMS 官网 ↗</a><a href="https://github.com/FDU-MATH">GitHub ↗</a><a href="{{ '/about/' | relative_url }}">关于与贡献</a></div></div>
+    <div class="footer-bottom">© FDU-MATH contributors · 内容及代码许可见 <a href="https://github.com/FDU-MATH/FDU-MATH.github.io">源仓库</a> · <a href="{{ '/archive/2022-home/' | relative_url }}">2022 旧站</a></div>
+  </footer>
+</body>
+</html>
