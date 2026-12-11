@@ -15,6 +15,14 @@ jobs:
         uses: actions/jekyll-build-pages@v1
       - run: node --check assets/portal/portal.js
       - run: node --check assets/portal/course-catalog.js
+      - run: node --check assets/portal/campus-access.js
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: _backend/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit --no-fund && npm test
+        working-directory: _backend
       - run: python3 scripts/build_course_catalog.py --check
       - run: python3 -m unittest discover -s scripts -p test_course_catalog.py
       - run: node --test scripts/test_course_encryption.mjs
