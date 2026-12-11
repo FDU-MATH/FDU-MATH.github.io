@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 
 site = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
-routes = ("", "learn", "learn/courses", "events", "resources", "community", "about")
+routes = ("", "learn", "learn/courses", "events", "resources", "community", "about", "members")
 archives = ("archive/2022-home", "archive/2022-about", "courses", "activities", "posts")
 
 class Links(HTMLParser):
@@ -47,3 +47,5 @@ print(f"Verified {len(routes)} portal routes and {len(archives)} historical path
 course_page = (site / "learn/courses/index.html").read_text(encoding="utf-8")
 assert 'id="course-catalog"' in course_page
 assert (site / "assets/portal/courses-public.json").is_file()
+
+assert not (site / "_backend").exists()
