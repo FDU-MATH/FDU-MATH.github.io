@@ -1,0 +1,2153 @@
+{
+  "classes": [
+    {
+      "assessment": null,
+      "class_number": "MATH010001.01",
+      "course_code": "MATH010001",
+      "course_name": "预科数学（上）",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "肖晓"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH110001.01",
+      "course_code": "MATH110001",
+      "course_name": "数学概论",
+      "credits": "2",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "杭国明"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH115001.01",
+      "course_code": "MATH115001",
+      "course_name": "天才引导的历程——数学史上的重大发现",
+      "credits": "1",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "杨翎"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120003.01",
+      "course_code": "MATH120003",
+      "course_name": "高等数学B(上）",
+      "credits": "5",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "陆立强"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120003.02",
+      "course_code": "MATH120003",
+      "course_name": "高等数学B(上）",
+      "credits": "5",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "石磊"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120003.03",
+      "course_code": "MATH120003",
+      "course_name": "高等数学B(上）",
+      "credits": "5",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张仑"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120003.04",
+      "course_code": "MATH120003",
+      "course_name": "高等数学B(上）",
+      "credits": "5",
+      "section": "04",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "任汝飞"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120005.02",
+      "course_code": "MATH120005",
+      "course_name": "高等数学C(上）",
+      "credits": "4",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "朱慧敏"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120007.01",
+      "course_code": "MATH120007",
+      "course_name": "高等数学D",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "许虹"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120007.02",
+      "course_code": "MATH120007",
+      "course_name": "高等数学D",
+      "credits": "4",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张静"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120007.05",
+      "course_code": "MATH120007",
+      "course_name": "高等数学D",
+      "credits": "4",
+      "section": "05",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "王珺"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120010.01",
+      "course_code": "MATH120010",
+      "course_name": "解析几何",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "莫景科"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120010.02",
+      "course_code": "MATH120010",
+      "course_name": "解析几何",
+      "credits": "3",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "杨翎"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120011.01",
+      "course_code": "MATH120011",
+      "course_name": "高等代数Ⅰ",
+      "credits": "5",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "朱胜林",
+        "齐子豪"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120011.02",
+      "course_code": "MATH120011",
+      "course_name": "高等代数Ⅰ",
+      "credits": "5",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "朱胜林",
+        "齐子豪"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120011.03",
+      "course_code": "MATH120011",
+      "course_name": "高等代数Ⅰ",
+      "credits": "5",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "谢启鸿",
+        "冯鸽"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120011.04",
+      "course_code": "MATH120011",
+      "course_name": "高等代数Ⅰ",
+      "credits": "5",
+      "section": "04",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "谢启鸿",
+        "冯鸽"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120011.05",
+      "course_code": "MATH120011",
+      "course_name": "高等代数Ⅰ",
+      "credits": "5",
+      "section": "05",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李骏",
+        "韩京俊",
+        "江辰",
+        "周杨"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120011.06",
+      "course_code": "MATH120011",
+      "course_name": "高等代数Ⅰ",
+      "credits": "5",
+      "section": "06",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李骏",
+        "韩京俊",
+        "江辰",
+        "周杨"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120012.01",
+      "course_code": "MATH120012",
+      "course_name": "微积分（上）",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张建国"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120014.01",
+      "course_code": "MATH120014",
+      "course_name": "数学分析AI",
+      "credits": "5",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "严金海",
+        "王丽丹"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120014.02",
+      "course_code": "MATH120014",
+      "course_name": "数学分析AI",
+      "credits": "5",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "严金海",
+        "王丽丹"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120014.03",
+      "course_code": "MATH120014",
+      "course_name": "数学分析AI",
+      "credits": "5",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "吴昊",
+        "翟剑"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120014.04",
+      "course_code": "MATH120014",
+      "course_name": "数学分析AI",
+      "credits": "5",
+      "section": "04",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "吴昊",
+        "翟剑"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.02",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张巍"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.03",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张守志"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.04",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "04",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "郭跃飞"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.05",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "05",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "王勇"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.06",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "06",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "应坚刚"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.07",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "07",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "官辉琪"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.08",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "08",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "严金海"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.09",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "09",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "徐禛"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.10",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "10",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "谢锡麟"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.11",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "11",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "谢锡麟"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120016.12",
+      "course_code": "MATH120016",
+      "course_name": "数学分析BI",
+      "credits": "5",
+      "section": "12",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "吴汉忠"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120020.02",
+      "course_code": "MATH120020",
+      "course_name": "线性代数（理工类）",
+      "credits": "3",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "蔡志杰"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120021.01",
+      "course_code": "MATH120021",
+      "course_name": "高等数学A(上）",
+      "credits": "5",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "徐惠平"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120021.02",
+      "course_code": "MATH120021",
+      "course_name": "高等数学A(上）",
+      "credits": "5",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "范恩贵"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120021.03",
+      "course_code": "MATH120021",
+      "course_name": "高等数学A(上）",
+      "credits": "5",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "刘旭胜"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120021.04",
+      "course_code": "MATH120021",
+      "course_name": "高等数学A(上）",
+      "credits": "5",
+      "section": "04",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "黄昭波"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120021.05",
+      "course_code": "MATH120021",
+      "course_name": "高等数学A(上）",
+      "credits": "5",
+      "section": "05",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张永前"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120021.08",
+      "course_code": "MATH120021",
+      "course_name": "高等数学A(上）",
+      "credits": "5",
+      "section": "08",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "刘进"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120044.01",
+      "course_code": "MATH120044",
+      "course_name": "线性代数",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "杭国明"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120045.01",
+      "course_code": "MATH120045",
+      "course_name": "高等数学C I",
+      "credits": "5",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "杭国明"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120045.02",
+      "course_code": "MATH120045",
+      "course_name": "高等数学C I",
+      "credits": "5",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "肖晓"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120045.03",
+      "course_code": "MATH120045",
+      "course_name": "高等数学C I",
+      "credits": "5",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "秦振云"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120045.04",
+      "course_code": "MATH120045",
+      "course_name": "高等数学C I",
+      "credits": "5",
+      "section": "04",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "贺丹青"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120045.05",
+      "course_code": "MATH120045",
+      "course_name": "高等数学C I",
+      "credits": "5",
+      "section": "05",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "黄耿耿"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120045.06",
+      "course_code": "MATH120045",
+      "course_name": "高等数学C I",
+      "credits": "5",
+      "section": "06",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "曲鹏"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120045.07",
+      "course_code": "MATH120045",
+      "course_name": "高等数学C I",
+      "credits": "5",
+      "section": "07",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "朱慧敏"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH120045.08",
+      "course_code": "MATH120045",
+      "course_name": "高等数学C I",
+      "credits": "5",
+      "section": "08",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "王剑波"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130001.01",
+      "course_code": "MATH130001",
+      "course_name": "数学分析III",
+      "credits": "5",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李洪全",
+        "杨志伟"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130001.02",
+      "course_code": "MATH130001",
+      "course_name": "数学分析III",
+      "credits": "5",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李洪全",
+        "杨志伟"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130001.03",
+      "course_code": "MATH130001",
+      "course_name": "数学分析III",
+      "credits": "5",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "肖体俊",
+        "姚鹿鸣"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130001.04",
+      "course_code": "MATH130001",
+      "course_name": "数学分析III",
+      "credits": "5",
+      "section": "04",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "肖体俊",
+        "姚鹿鸣"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130004.01",
+      "course_code": "MATH130004",
+      "course_name": "常微分方程",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "林伟"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130004.02",
+      "course_code": "MATH130004",
+      "course_name": "常微分方程",
+      "credits": "3",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张国华"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130004.03",
+      "course_code": "MATH130004",
+      "course_name": "常微分方程",
+      "credits": "3",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "严军"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130004.04",
+      "course_code": "MATH130004",
+      "course_name": "常微分方程",
+      "credits": "3",
+      "section": "04",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "林伟"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130005.01",
+      "course_code": "MATH130005",
+      "course_name": "抽象代数",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "王庆雪"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130005.02",
+      "course_code": "MATH130005",
+      "course_name": "抽象代数",
+      "credits": "3",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李志远"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130005.03",
+      "course_code": "MATH130005",
+      "course_name": "抽象代数",
+      "credits": "3",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "陈猛"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130006.01",
+      "course_code": "MATH130006",
+      "course_name": "复变函数",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "陈伯勇"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130009.01",
+      "course_code": "MATH130009",
+      "course_name": "概率论",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "许明宇"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130009h.01",
+      "course_code": "MATH130009h",
+      "course_name": "概率论(H)",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "谢践生"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130011.01",
+      "course_code": "MATH130011",
+      "course_name": "泛函分析",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "徐胜芝"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130011.02",
+      "course_code": "MATH130011",
+      "course_name": "泛函分析",
+      "credits": "3",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "王凯"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130011h.01",
+      "course_code": "MATH130011h",
+      "course_name": "泛函分析(H)",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "姚一隽",
+        "章嘉雯",
+        "伊泽霖"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130012.02",
+      "course_code": "MATH130012",
+      "course_name": "数理方程",
+      "credits": "3",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "王志强"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130012h.01",
+      "course_code": "MATH130012h",
+      "course_name": "数理方程（H）",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "雷震"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130013.01",
+      "course_code": "MATH130013",
+      "course_name": "微分几何",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "嵇庆春"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130013.02",
+      "course_code": "MATH130013",
+      "course_name": "微分几何",
+      "credits": "3",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "谢纳庆"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130017h.01",
+      "course_code": "MATH130017h",
+      "course_name": "微分流形(H)",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "东瑜昕"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130018.01",
+      "course_code": "MATH130018",
+      "course_name": "小波分析",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张德志"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130022.01",
+      "course_code": "MATH130022",
+      "course_name": "应用偏微分方程",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "王利彬"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130026.01",
+      "course_code": "MATH130026",
+      "course_name": "生物数学",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李春贺"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130027.01",
+      "course_code": "MATH130027",
+      "course_name": "数学金融学",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张奇"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130030.01",
+      "course_code": "MATH130030",
+      "course_name": "专题讨论",
+      "credits": "2",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李春贺"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130032.01",
+      "course_code": "MATH130032",
+      "course_name": "动力系统",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "梁振国",
+        "张国华"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130033.01",
+      "course_code": "MATH130033",
+      "course_name": "利息理论",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李荣敏"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130036.01",
+      "course_code": "MATH130036",
+      "course_name": "计算方法",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "高卫国"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130043.01",
+      "course_code": "MATH130043",
+      "course_name": "数论基础",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "任汝飞"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130052.01",
+      "course_code": "MATH130052",
+      "course_name": "Fourier分析",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李洪全"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130055.01",
+      "course_code": "MATH130055",
+      "course_name": "非寿险精算数学",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李荣敏"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130056.01",
+      "course_code": "MATH130056",
+      "course_name": "复分析",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "邱维元"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130057.01",
+      "course_code": "MATH130057",
+      "course_name": "控制理论基础",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "许亚善"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130059.01",
+      "course_code": "MATH130059",
+      "course_name": "数据结构",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "朱松"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130067.01",
+      "course_code": "MATH130067",
+      "course_name": "时间序列分析",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "赵冬华"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130068.01",
+      "course_code": "MATH130068",
+      "course_name": "抽象代数续论",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "吴泉水"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130072.01",
+      "course_code": "MATH130072",
+      "course_name": "数值逼近",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "苏仰锋"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130073.01",
+      "course_code": "MATH130073",
+      "course_name": "数值代数",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "薛军工"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130074.01",
+      "course_code": "MATH130074",
+      "course_name": "积分方程数值解法",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "张云新"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130080.01",
+      "course_code": "MATH130080",
+      "course_name": "科学计算",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "魏益民"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130091.01",
+      "course_code": "MATH130091",
+      "course_name": "数学分析原理",
+      "credits": "5",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "周子翔",
+        "邵杰"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130091.02",
+      "course_code": "MATH130091",
+      "course_name": "数学分析原理",
+      "credits": "5",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "周子翔",
+        "邵杰"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130108.01",
+      "course_code": "MATH130108",
+      "course_name": "反问题的正则化理论",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "陆帅"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130111.01",
+      "course_code": "MATH130111",
+      "course_name": "流形的拓扑学",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "马继明"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130112.01",
+      "course_code": "MATH130112",
+      "course_name": "拓扑学Ⅱ",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "马继明"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130112h.01",
+      "course_code": "MATH130112h",
+      "course_name": "代数拓扑(H)",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "吕志"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130113.01",
+      "course_code": "MATH130113",
+      "course_name": "几何拓扑选讲",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "李平"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130114.01",
+      "course_code": "MATH130114",
+      "course_name": "泛函分析续论",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "郭坤宇"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130121.01",
+      "course_code": "MATH130121",
+      "course_name": "现代偏微分方程",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "周忆"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130126.01",
+      "course_code": "MATH130126",
+      "course_name": "遍历论",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "田学廷"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130130.01",
+      "course_code": "MATH130130",
+      "course_name": "代数几何初步",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "江智"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130133.01",
+      "course_code": "MATH130133",
+      "course_name": "解析数论",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "石荣刚"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130137.01",
+      "course_code": "MATH130137",
+      "course_name": "线性与非线性规划",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "杨卫红"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130139.01",
+      "course_code": "MATH130139",
+      "course_name": "几何测度论",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "华波波"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130141.01",
+      "course_code": "MATH130141",
+      "course_name": "图论初步",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "吴河辉"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130143h.03",
+      "course_code": "MATH130143h",
+      "course_name": "现代代数学II(H)",
+      "credits": "4",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "王庆雪"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130152.01",
+      "course_code": "MATH130152",
+      "course_name": "经典数学思想I",
+      "credits": "2",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "傅吉祥",
+        "沈维孝",
+        "姚一隽"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130154.01",
+      "course_code": "MATH130154",
+      "course_name": "数学分析I（英才班）",
+      "credits": "6",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "楼红卫",
+        "蔡圆"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130154.02",
+      "course_code": "MATH130154",
+      "course_name": "数学分析I（英才班）",
+      "credits": "6",
+      "section": "02",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "楼红卫",
+        "蔡圆"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130154.03",
+      "course_code": "MATH130154",
+      "course_name": "数学分析I（英才班）",
+      "credits": "6",
+      "section": "03",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "楼红卫",
+        "蔡圆"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130159.01",
+      "course_code": "MATH130159",
+      "course_name": "现代概率论基础I",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "Elie Francis AIDEKON"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130162.01",
+      "course_code": "MATH130162",
+      "course_name": "独立学习I",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "姚一隽"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130163.01",
+      "course_code": "MATH130163",
+      "course_name": "独立学习Ⅱ",
+      "credits": "4",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "王志强"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130166.01",
+      "course_code": "MATH130166",
+      "course_name": "经典物理选讲",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "周子翔",
+        "梁振国",
+        "陈曦"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    },
+    {
+      "assessment": null,
+      "class_number": "MATH130167.01",
+      "course_code": "MATH130167",
+      "course_name": "Current理论",
+      "credits": "3",
+      "section": "01",
+      "source": "published_2022_archive",
+      "status": "historical",
+      "teachers": [
+        "丁琪"
+      ],
+      "term": "2022-2023学年1学期",
+      "textbooks": null
+    }
+  ],
+  "code_relations": [],
+  "courses": [
+    {
+      "code": "MATH010001",
+      "name": "预科数学（上）",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH110001",
+      "name": "数学概论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH115001",
+      "name": "天才引导的历程——数学史上的重大发现",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120003",
+      "name": "高等数学B(上）",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120005",
+      "name": "高等数学C(上）",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120007",
+      "name": "高等数学D",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120010",
+      "name": "解析几何",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120011",
+      "name": "高等代数Ⅰ",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120012",
+      "name": "微积分（上）",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120014",
+      "name": "数学分析AI",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120016",
+      "name": "数学分析BI",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120020",
+      "name": "线性代数（理工类）",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120021",
+      "name": "高等数学A(上）",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120044",
+      "name": "线性代数",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH120045",
+      "name": "高等数学C I",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130001",
+      "name": "数学分析III",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130004",
+      "name": "常微分方程",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130005",
+      "name": "抽象代数",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130006",
+      "name": "复变函数",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130009",
+      "name": "概率论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130009h",
+      "name": "概率论(H)",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130011",
+      "name": "泛函分析",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130011h",
+      "name": "泛函分析(H)",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130012",
+      "name": "数理方程",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130012h",
+      "name": "数理方程（H）",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130013",
+      "name": "微分几何",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130017h",
+      "name": "微分流形(H)",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130018",
+      "name": "小波分析",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130022",
+      "name": "应用偏微分方程",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130026",
+      "name": "生物数学",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130027",
+      "name": "数学金融学",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130030",
+      "name": "专题讨论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130032",
+      "name": "动力系统",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130033",
+      "name": "利息理论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130036",
+      "name": "计算方法",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130043",
+      "name": "数论基础",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130052",
+      "name": "Fourier分析",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130055",
+      "name": "非寿险精算数学",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130056",
+      "name": "复分析",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130057",
+      "name": "控制理论基础",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130059",
+      "name": "数据结构",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130067",
+      "name": "时间序列分析",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130068",
+      "name": "抽象代数续论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130072",
+      "name": "数值逼近",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130073",
+      "name": "数值代数",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130074",
+      "name": "积分方程数值解法",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130080",
+      "name": "科学计算",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130091",
+      "name": "数学分析原理",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130108",
+      "name": "反问题的正则化理论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130111",
+      "name": "流形的拓扑学",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130112",
+      "name": "拓扑学Ⅱ",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130112h",
+      "name": "代数拓扑(H)",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130113",
+      "name": "几何拓扑选讲",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130114",
+      "name": "泛函分析续论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130121",
+      "name": "现代偏微分方程",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130126",
+      "name": "遍历论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130130",
+      "name": "代数几何初步",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130133",
+      "name": "解析数论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130137",
+      "name": "线性与非线性规划",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130139",
+      "name": "几何测度论",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130141",
+      "name": "图论初步",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130143h",
+      "name": "现代代数学II(H)",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130152",
+      "name": "经典数学思想I",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130154",
+      "name": "数学分析I（英才班）",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130159",
+      "name": "现代概率论基础I",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130162",
+      "name": "独立学习I",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130163",
+      "name": "独立学习Ⅱ",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130166",
+      "name": "经典物理选讲",
+      "source": "published_2022_archive"
+    },
+    {
+      "code": "MATH130167",
+      "name": "Current理论",
+      "source": "published_2022_archive"
+    }
+  ],
+  "schema_version": 1
+}
