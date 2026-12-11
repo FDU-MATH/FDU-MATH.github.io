@@ -1,0 +1,33 @@
+---
+layout: portal
+permalink: /learn/courses/
+title: 课程索引
+---
+<section class="page-intro section-shell">
+  <span class="eyebrow">01 / COURSE CATALOG</span>
+  <h1>课程与平行教学班</h1>
+  <p>以课程代码查找课程，再按学期查看不同平行教学班。公开索引目前仅收录旧站 2022–2023 学年第一学期本科归档，不代表当前开课。</p>
+</section>
+<section class="section-shell course-catalog" id="course-catalog" data-url="{{ '/assets/portal/courses-public.json' | relative_url }}">
+  <div class="catalog-controls">
+    <label>搜索课程代码、名称或教师<input type="search" id="course-search" placeholder="例如：随机过程"></label>
+    <label>学期<select id="course-term"><option value="">全部学期</option></select></label>
+    <label class="catalog-checkbox"><input type="checkbox" id="course-unconfirmed"> 包含未确认开课记录</label>
+  </div>
+  <p id="course-summary" role="status" aria-live="polite">正在读取公开课程索引…</p>
+  <div id="course-results" class="catalog-results"></div>
+  <details class="panel private-catalog">
+    <summary>在本机查看已授权的加密课程数据</summary>
+    <p>选择加密数据文件及对应密钥文件。两者只在本浏览器内处理，不会上传或保存到网站；关闭页面即清除本次解密结果。请勿分享密钥。</p>
+    <div class="catalog-controls">
+      <label>加密数据文件<input id="catalog-envelope" type="file" accept=".json,application/json"></label>
+      <label>独立密钥文件<input id="catalog-key" type="file"></label>
+    </div>
+    <button type="button" class="btn" id="catalog-unlock">本机解密</button>
+    <button type="button" class="btn" id="catalog-lock" hidden>恢复公开索引</button>
+    <p id="catalog-private-status" role="status" aria-live="polite"></p>
+  </details>
+  <noscript><p>此索引需要 JavaScript；仍可直接查看<a href="{{ '/courses/' | relative_url }}">旧版归档</a>。</p></noscript>
+  <p><a class="text-link" href="{{ '/courses/' | relative_url }}">查看原始 2022 归档 →</a> · <a class="text-link" href="{{ '/learn/' | relative_url }}">返回学习栏目</a></p>
+</section>
+<script defer src="{{ '/assets/portal/course-catalog.js' | relative_url }}"></script>

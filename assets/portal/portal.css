@@ -10,3 +10,18 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.feature-card:hover{transform:none}}
 
 .event-subheading{font-size:19px;margin:30px 0 14px;color:var(--ink)}
+
+/* Course identity, semester and parallel teaching classes. */
+.course-catalog{margin-bottom:64px}.catalog-controls{display:grid;grid-template-columns:2fr 1fr auto;gap:14px;align-items:end;margin-bottom:18px}
+.catalog-controls label{display:grid;gap:6px;font-size:13px;font-weight:700}
+.catalog-controls input:not([type=checkbox]),.catalog-controls select{min-width:0;padding:11px 12px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.catalog-controls .catalog-checkbox{display:flex;align-items:center;gap:7px;padding-bottom:9px}
+#course-summary,.catalog-muted{color:var(--muted);font-size:13px}.catalog-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 30px}
+.catalog-course{padding:22px;border:1px solid var(--border);border-radius:12px;background:#fff;min-width:0}.catalog-course h2{font-size:20px;margin:6px 0 8px;overflow-wrap:anywhere}
+.catalog-code{font:600 12px ui-monospace,monospace;color:#345a7e;overflow-wrap:anywhere}
+.catalog-term{margin-top:18px}.catalog-term h3{font-size:14px;color:var(--muted);margin:0 0 7px}.catalog-class{border-top:1px solid var(--border);padding:10px 0}
+.catalog-class summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:13px}.catalog-class summary strong{flex:1}
+.catalog-badge{color:#42617b;background:#eaf1f8;border-radius:5px;font-size:10px;padding:3px 6px}.catalog-details{display:grid;grid-template-columns:5em 1fr;gap:6px 12px;margin:12px 0 3px;font-size:13px}
+.catalog-details dd{margin:0}.catalog-details dt{color:var(--muted)}.catalog-relation{padding:10px;background:#f3f6f9;border-radius:6px;font-size:12px}
+.catalog-relation p{margin:4px 0 0}.private-catalog{min-height:auto;margin:20px 0}.private-catalog summary{font-weight:700;cursor:pointer}.private-catalog p{font-size:13px;color:var(--muted)}.private-catalog .btn{color:#fff;background:#173c62;border:0;cursor:pointer;margin-right:7px}
+@media(max-width:760px){.catalog-controls{grid-template-columns:1fr}.catalog-results{grid-template-columns:1fr}.catalog-course{padding:18px}}
