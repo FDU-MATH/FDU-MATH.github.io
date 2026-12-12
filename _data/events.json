@@ -76,6 +76,21 @@
       "year": 2026
     },
     {
+      "id": "41ff71ffda556ba73c8d",
+      "source": "SCMS",
+      "title": "Reduction to Depth Zero and the Local Theta Correspondence",
+      "url": "https://scms.fudan.edu.cn/info/6253/14242.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "date_text": "Dec 14, 2026",
+      "speaker": "Jia-Jun Ma（Xiamen University）",
+      "month": "DEC",
+      "day": "14",
+      "year": 2026
+    },
+    {
       "id": "bdcb75949be9f1092db5",
       "source": "SCMS",
       "title": "On the ODP gap conjecture",
@@ -886,5 +901,5 @@
       "year": 2025
     }
   ],
-  "updated_on": "2026-12-11"
+  "updated_on": "2026-12-12"
 }
