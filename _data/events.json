@@ -46,6 +46,36 @@
       "year": 2026
     },
     {
+      "id": "8770e0306a65bf0b1b2b",
+      "source": "SCMS",
+      "title": "Percolation on Bidirected Graphs",
+      "url": "https://scms.fudan.edu.cn/info/6433/14282.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "date_text": "Dec 18, 2026",
+      "speaker": "Yuliang Shi (University of British Columbia)",
+      "month": "DEC",
+      "day": "18",
+      "year": 2026
+    },
+    {
+      "id": "7c41427d2cebcc60856a",
+      "source": "SCMS",
+      "title": "Deligne-Lusztig theory for Jacobi groups",
+      "url": "https://scms.fudan.edu.cn/info/6253/14272.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "date_text": "Dec 18, 2026",
+      "speaker": "Xinwen Zhu（Stanford University）",
+      "month": "DEC",
+      "day": "18",
+      "year": 2026
+    },
+    {
       "id": "d8e2bf03a3c203920b51",
       "source": "SCMS",
       "title": "Counting points on Affine Deligne-Lusztig Varieties via the Bernstein centre",
@@ -61,6 +91,21 @@
       "year": 2026
     },
     {
+      "id": "e6519ecc5908362ad9a1",
+      "source": "SCMS",
+      "title": "Limit Theorems for Tail Empirical Processes and Estimating Extremely High Quantiles under Predictive Functional Dependence Measures",
+      "url": "https://scms.fudan.edu.cn/info/6343/14302.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "date_text": "Dec 16, 2026",
+      "speaker": "He Tang (SCMS)",
+      "month": "DEC",
+      "day": "16",
+      "year": 2026
+    },
+    {
       "id": "bc805b525560c873edb0",
       "source": "SCMS",
       "title": "Understanding and Advancing AI Agents: From Learning Dynamics to Formal Verification",
@@ -73,6 +118,51 @@
       "speaker": "Shuyue Hu ( Shanghai AI Lab )",
       "month": "DEC",
       "day": "16",
+      "year": 2026
+    },
+    {
+      "id": "88958d11f018bd86c30a",
+      "source": "SCMS",
+      "title": "Optimal Control and Mean-Field Limits of Branching Diffusions",
+      "url": "https://scms.fudan.edu.cn/info/6493/14292.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "date_text": "Dec 16, 2026",
+      "speaker": "Tianxu Lan (SCMS)",
+      "month": "DEC",
+      "day": "16",
+      "year": 2026
+    },
+    {
+      "id": "7a89405ca66ba7a9737b",
+      "source": "SCMS",
+      "title": "Agent Harness: Building Self-Improving and Long-Horizon Autonomous Agents",
+      "url": "https://scms.fudan.edu.cn/info/6273/14222.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "date_text": "Dec 16, 2026",
+      "speaker": "Shuyue Hu ( Shanghai AI Lab )",
+      "month": "DEC",
+      "day": "16",
+      "year": 2026
+    },
+    {
+      "id": "6d98676d834d824aab06",
+      "source": "SCMS",
+      "title": "Directional Measure Rigidity for Time-Changed First Row Unipotent Actions",
+      "url": "https://scms.fudan.edu.cn/info/6273/14262.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "date_text": "Dec 14, 2026",
+      "speaker": "Daren Wei ( National University of Singapore‌ )",
+      "month": "DEC",
+      "day": "14",
       "year": 2026
     },
     {
@@ -901,5 +991,5 @@
       "year": 2025
     }
   ],
-  "updated_on": "2026-12-12"
+  "updated_on": "2026-12-14"
 }
