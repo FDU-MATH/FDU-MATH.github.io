@@ -76,6 +76,21 @@
       "year": 2026
     },
     {
+      "id": "19cf7963bd4e01035640",
+      "source": "SCMS",
+      "title": "RESEARCH ABOUT HYPER-KAHLER MANIFOLD IN ALGEBRAIC GEOMETRY",
+      "url": "https://scms.fudan.edu.cn/info/6223/14312.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "date_text": "Dec 18, 2026",
+      "speaker": "Yuxuan Yang (SCMS)",
+      "month": "DEC",
+      "day": "18",
+      "year": 2026
+    },
+    {
       "id": "d8e2bf03a3c203920b51",
       "source": "SCMS",
       "title": "Counting points on Affine Deligne-Lusztig Varieties via the Bernstein centre",
@@ -991,5 +1006,5 @@
       "year": 2025
     }
   ],
-  "updated_on": "2026-12-14"
+  "updated_on": "2026-12-15"
 }
