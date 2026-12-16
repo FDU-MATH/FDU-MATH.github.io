@@ -1,0 +1,31 @@
+---
+layout: portal
+permalink: /members/
+title: 校友与校内资源
+---
+<section class="page-intro section-shell">
+  <span class="eyebrow">MEMBERS / UNIVERSITY EMAIL</span>
+  <h1>校邮认证与校内资源</h1>
+  <p>使用复旦大学邮箱验证身份，无需 GitHub 账号。无需认证即可浏览公开课程、活动及工具。</p>
+</section>
+<section class="section-shell" id="campus-access" data-config="{{ '/assets/portal/campus-config.json' | relative_url }}" data-sdk="{{ '/assets/portal/vendor/supabase-2.120.0.js' | relative_url }}">
+  <article class="panel">
+    <p id="campus-status" role="status" aria-live="polite">正在查询认证服务…</p>
+    <form id="campus-email-form" class="catalog-controls" hidden>
+      <label>复旦邮箱<input id="campus-email" type="email" autocomplete="email" required placeholder="学号@m.fudan.edu.cn"></label>
+      <button class="btn" type="submit">发送验证码</button>
+    </form>
+    <form id="campus-code-form" class="catalog-controls" hidden>
+      <label>一次性验证码<input id="campus-code" autocomplete="one-time-code" inputmode="numeric" pattern="[0-9]{6,10}" required></label>
+      <button type="submit" class="btn">验证邮箱</button>
+    </form>
+    <div id="campus-session" hidden><button class="btn" type="button" id="campus-logout">退出登录</button></div>
+    <p class="catalog-muted">认证只确认你拥有该邮箱。平台不会索取学校邮箱密码，也不会把你的邮箱公开展示。</p>
+    <p><a class="text-link" href="{{ '/learn/courses/' | relative_url }}">浏览公开课程 →</a></p>
+  </article>
+  <section class="panel" id="campus-library" hidden>
+    <h2>校内共享资料</h2><p>只显示经过审核、获准校内共享的资料。尚未获授权的课程记录保持离线。</p>
+    <div id="campus-resources"></div>
+  </section>
+</section>
+<script defer src="{{ '/assets/portal/campus-access.js' | relative_url }}"></script>

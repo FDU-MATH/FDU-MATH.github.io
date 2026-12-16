@@ -25,3 +25,11 @@
 .catalog-details dd{margin:0}.catalog-details dt{color:var(--muted)}.catalog-relation{padding:10px;background:#f3f6f9;border-radius:6px;font-size:12px}
 .catalog-relation p{margin:4px 0 0}.private-catalog{min-height:auto;margin:20px 0}.private-catalog summary{font-weight:700;cursor:pointer}.private-catalog p{font-size:13px;color:var(--muted)}.private-catalog .btn{color:#fff;background:#173c62;border:0;cursor:pointer;margin-right:7px}
 @media(max-width:760px){.catalog-controls{grid-template-columns:1fr}.catalog-results{grid-template-columns:1fr}.catalog-course{padding:18px}}
+
+/* Campus pages never render unauthenticated controls or protected results. */
+#campus-access [hidden]{display:none!important}
+#campus-access .catalog-controls{grid-template-columns:minmax(0,1fr) auto;max-width:680px}
+#campus-library{margin-top:18px}
+#campus-resources article+article{margin-top:12px}
+#campus-resources .btn{margin:5px 8px 5px 0}
+@media(max-width:650px){#campus-access .catalog-controls{grid-template-columns:1fr}}

@@ -22,6 +22,7 @@
         {% for item in site.data.navigation.main %}
         <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {% endfor %}
+        <a href="{{ '/members/' | relative_url }}"{% if page.url == '/members/' %} aria-current="page"{% endif %}>校邮认证</a>
         <a class="nav-github" href="https://github.com/FDU-MATH">GitHub ↗</a>
       </nav>
     </div>

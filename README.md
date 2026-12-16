@@ -47,3 +47,9 @@ unencrypted import, or key. A separately authorized recipient can select the
 encrypted file and key on `/learn/courses/`; decryption and rendering are local
 to the browser, without an upload or browser storage. Publishing a ciphertext
 or distributing a key requires an explicit data-access decision.
+
+
+### 校邮认证（尚未启用）
+
+`/members/` 提供独立认证入口，公开页面仍静态访问。详细部署、授权与验证步骤见
+[`_backend/README.md`](_backend/README.md)。真实用户及资料不在 GitHub 中存储。

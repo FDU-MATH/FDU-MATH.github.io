@@ -1,0 +1,1 @@
+{"name":"fdu-math-campus-policy-tests","private":true,"type":"module","scripts":{"test":"node tests/rls.mjs && node --test tests/client.mjs"},"devDependencies":{"@electric-sql/pglite":"0.6.3","jsdom":"26.1.0"}}
