@@ -16,6 +16,36 @@
       "year": 2027
     },
     {
+      "id": "cf56bbd6c937fad9d2d2",
+      "source": "SCMS",
+      "title": "Sheaf stable pairs on projective surfaces",
+      "url": "https://scms.fudan.edu.cn/info/6223/14342.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "date_text": "Dec 25, 2026",
+      "speaker": "Jia Jia (Shanghai Institute for Mathematics and Interdisciplinary Sciences)",
+      "month": "DEC",
+      "day": "25",
+      "year": 2026
+    },
+    {
+      "id": "e2df07720cf22f6398b7",
+      "source": "SCMS",
+      "title": "Some results on entropy rigidity of surface group representations",
+      "url": "https://scms.fudan.edu.cn/info/6273/14362.htm",
+      "category": "Seminars",
+      "date_kind": "event",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date_text": "Dec 23, 2026",
+      "speaker": "Zhufeng Yao ( National University of Singapore‌ )",
+      "month": "DEC",
+      "day": "23",
+      "year": 2026
+    },
+    {
       "id": "adfb0d48fe6ecaef50a6",
       "source": "SCMS",
       "title": "Generative AI Meets Music Theory",
@@ -661,6 +691,21 @@
       "year": 2025
     },
     {
+      "id": "9f712393ea4c2df66cfc",
+      "source": "数学科学学院",
+      "title": "AI时代数学与计算机学科交叉研讨会",
+      "url": "https://math.fudan.edu.cn/56/be/c52523a808638/page.htm",
+      "category": "学术会议",
+      "date_kind": "announcement",
+      "start": "2025-12-16",
+      "end": "2025-12-16",
+      "date_text": "2025-12-16",
+      "speaker": "",
+      "month": "DEC",
+      "day": "16",
+      "year": 2025
+    },
+    {
       "id": "9f3824733da8acd99e2d",
       "source": "数学科学学院",
       "title": "长三角概率统计讨论班（复旦大学-同济大学联合主办）",
@@ -815,6 +860,21 @@
       "source": "数学科学学院",
       "title": "2026年第34届长江偏微分方程",
       "url": "https://math.fudan.edu.cn/07/72/c52523a788338/page.htm",
+      "category": "学术会议",
+      "date_kind": "announcement",
+      "start": "2025-12-16",
+      "end": "2025-12-16",
+      "date_text": "2025-12-16",
+      "speaker": "",
+      "month": "DEC",
+      "day": "16",
+      "year": 2025
+    },
+    {
+      "id": "4a43ed324551f28f8494",
+      "source": "数学科学学院",
+      "title": "Mini-Workshop on Algebraic Geometry",
+      "url": "https://math.fudan.edu.cn/56/89/c52523a808585/page.htm",
       "category": "学术会议",
       "date_kind": "announcement",
       "start": "2025-12-16",
@@ -1006,5 +1066,5 @@
       "year": 2025
     }
   ],
-  "updated_on": "2026-12-15"
+  "updated_on": "2026-12-18"
 }
